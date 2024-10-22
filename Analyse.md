@@ -1,6 +1,8 @@
 # 1. User Experience
 
-## **Beschrijf de verschillende type personen in jouw doelgroep en bepaal wat de randvoorwaarden zijn die door bijvoorbeeld hun devices of tech-geletterdheid gesteld worden:**
+## Doelgroep & Randvoorwaarden
+
+**Beschrijf de verschillende type personen in jouw doelgroep en bepaal wat de randvoorwaarden zijn die door bijvoorbeeld hun devices of tech-geletterdheid gesteld worden:**
 
 De doelgroep zijn buurtbewoners uit Amsterdam en omgeving die geïnteresseerd zijn in samen groener leven. Dit betreft alle leeftijden, maar met name ouderen. Ook is het een hele multiculturele doelgroep van mensen met verschillende achtergronden.
 
@@ -17,8 +19,9 @@ De doelgroep zijn buurtbewoners uit Amsterdam en omgeving die geïnteresseerd zi
 
 Het platform moet eenvoudig te gebruiken zijn, vooral voor ouderen en mensen met beperkte technische kennis. Tegelijkertijd moet het aantrekkelijk en functioneel zijn voor jongere/technisch vaardigere gebruikers. Meertalige ondersteuning, toegankelijkheid en een gebruiksvriendelijke interface zijn essentieel om alle buurtbewoners bij een gezamenlijk groenere leefstijl betrekken en niemand buiten te sluiten.
 
-## **Onderzoek jouw tech-stack op user experience. Bijvoorbeeld door het doen van een snelle WCAG audit met lighthouse of Axe of een device test met een van de devices uit het device lab (de plastic koffers). Houdt je eerdere ervaring bij FDND met betrekking tot UX in het achterhoofd:**
+## WCAG Audit tech-stack
 
+**Onderzoek jouw tech-stack op user experience. Bijvoorbeeld door het doen van een snelle WCAG audit met lighthouse of Axe of een device test met een van de devices uit het device lab (de plastic koffers). Houdt je eerdere ervaring bij FDND met betrekking tot UX in het achterhoofd:**
 
 
 ### Performance
