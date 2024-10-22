@@ -30,3 +30,5 @@ Astro, Hygraph en Netlify vormen samen een sterke combinatie voor het bouwen van
 - **Q:** Astro heeft standaard Telemetry ingeschakeld. Je moet er zelf voor zorgen dat je dit uitschakelt als je geen gegevensverzameling wilt.
 
 
+## 2. Argumentatieschema
+
