@@ -37,7 +37,7 @@ Vervolgens heb ik de performance van de stekjes detailpagina getest en die kwam 
 Dit komt omdat de de foto die als header gebruikt wordt erg groot is.
 Wellicht dat je net zoals met Directus, met Hygraph ook de foto's naar beter format zoals AVIF of WEBP kan converteren.
 
-#### Bron
+**Bron**
 - [Image SEO with headless CMS](https://hygraph.com/blog/image-seo-with-headless-cms)
 
 ### Accessibility
