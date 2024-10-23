@@ -32,3 +32,4 @@ Astro, Hygraph en Netlify vormen samen een sterke combinatie voor het bouwen van
 
 ## 2. Argumentatieschema
 
+![image](https://github.com/user-attachments/assets/18beb589-8717-45d0-81d1-1b8a87cd08d5)
