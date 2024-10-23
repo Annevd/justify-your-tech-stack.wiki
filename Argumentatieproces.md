@@ -25,9 +25,9 @@ Astro, Hygraph en Netlify vormen samen een sterke combinatie voor het bouwen van
 - **K:** Astro toont vaak TypeScript-gerelateerde foutmeldingen door de ingebouwde TypeScript support.
 - **L:** Voor sommige geavanceerde functies, zoals het configureren van TypeScript (sterker nog, het uitzetten van TypeScript) is de Astro documentatie soms wat beperkter.
 - **M:** Je moet GraphQL begrijpen om een headless CMS zoals Hygraph te koppelen aan je Astro project.
-- **O:** Je moet op elke pagina handmatig je `BaseLayout` importeren i.p.v. dat je layout automatisch toegepast wordt op de pagina's.
-- **P:** Astro verbergt npm audit resultaten (Inclusief die over high severity vulnerabilities). Hierdoor kun je potentiële security vulnerabilities in de dependencies misschien over het hoofd zien.
-- **Q:** Astro heeft standaard Telemetry ingeschakeld. Je moet er zelf voor zorgen dat je dit uitschakelt als je geen gegevensverzameling wilt.
+- **N:** Je moet op elke pagina handmatig je `BaseLayout` importeren i.p.v. dat je layout automatisch toegepast wordt op de pagina's.
+- **O:** Astro verbergt npm audit resultaten (Inclusief die over high severity vulnerabilities). Hierdoor kun je potentiële security vulnerabilities in de dependencies misschien over het hoofd zien.
+- **P:** Astro heeft standaard Telemetry ingeschakeld. Je moet er zelf voor zorgen dat je dit uitschakelt als je geen gegevensverzameling wilt.
 
 
 ## 2. Argumentatieschema
