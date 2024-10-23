@@ -99,7 +99,7 @@ Daarnaast verbergt Astro de `npm audit`-resultaten, wat een potentieel veilighei
 Ten slotte heeft Astro standaard Telemetry ingeschakeld, waardoor automatisch gegevens worden verzameld over het gebruik van projecten. Je moet dit handmatig uitschakelen als je geen data wil delen. Dit kan vooral een probleem vormen voor bedrijven die gevoelige gegevens verwerken.
 
 
-## Conclusie
+### Conclusie
 
 In conclusie, hoewel er enkele nadelen zijn, zoals de TypeScript-foutmeldingen en de enige kennis om GraphQL te begrijpen, wegen de voordelen van Astro, Hygraph en Netlify zwaarder. 
 Je kun snel met Astro aan de slag door de simpele projectopzet en het ondersteund diverse frameworks zoals React, Vue en Svelte. De documentatie is uitgebreid en heeft handige tutorials waardoor je makkelijk kunt leren en problemen kunt oplossen. De herbruikbare componenten en de mogelijkheid om je data rechtstreeks in de frontmatter op te halen dragen bij aan de efficiëntie van het ontwikkelproces.
