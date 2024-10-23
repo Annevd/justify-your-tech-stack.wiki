@@ -5,7 +5,7 @@
 
 ## Standpunt
 
-Astro, Hygraph en Netlify vormen samen een sterke combinatie voor het bouwen van snelle en gebruiksvriendelijke websites.
+Astro en Hygraph vormen samen een sterke combinatie voor het bouwen van snelle en gebruiksvriendelijke websites.
 
 ### Voor
 
